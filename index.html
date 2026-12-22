@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday 💜</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="stars"></div>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <main class="page">
+      <nav class="topbar">
+        <span>✦</span>
+        <span>A little birthday magic</span>
+        <span>✦</span>
+      </nav>
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="eyebrow">TODAY IS ALL ABOUT YOU</div>
+
+        <div class="cake">🎂</div>
+
+        <h1>
+          Happy Birthday<br />
+          <span>Beautiful Soul</span>
+        </h1>
+
+        <p class="subtitle">النهارده يوم مميز… عشان اتولدت فيه أجمل أخت 💜</p>
+
+        <div class="divider">✧ ✧ ✧</div>
+
+        <p class="message">
+          في يوم زي ده، حبيت أقولك إن وجودك في حياتنا نعمة كبيرة. أتمنى سنتك
+          الجديدة تكون مليانة فرحة ونجاح وراحة بال، وكل أحلامك الصغيرة والكبيرة
+          تتحقق.
+        </p>
+
+        <p class="wish">تفضلي دايمًا منوّرة الدنيا يا أجمل أخت ✨</p>
+
+        <button
+          class="surprise-btn"
+          id="surpriseBtn"
+          type="button"
+          aria-controls="surprise"
+          aria-expanded="false"
+        >
+          اضغطي هنا للمفاجأة 🎁
+        </button>
+      </section>
+
+      <!-- GALLERY -->
+      <section class="section" id="memories">
+        <div class="section-kicker">LITTLE MOMENTS, BIG MEMORIES</div>
+
+        <h2>ذكريات حلوة 💜</h2>
+
+        <p class="section-intro">
+          كل صورة وراها حكاية… ودي شوية لحظات تستاهل تفضل فاكرينها.
+        </p>
+
+        <div class="gallery">
+          <button
+            class="photo-card"
+            type="button"
+            data-photo="images/Screenshot 2026-12-22 220354.png"
+          >
+            <img
+              src="images/Screenshot 2026-12-22 220354.png"
+              alt="الذكرى الأولى"
+            />
+          </button>
+
+          <button
+            class="photo-card"
+            type="button"
+            data-photo="images/Screenshot 2026-12-22 220446.png"
+          >
+            <img
+              src="images/Screenshot 2026-12-22 220446.png"
+              alt="الذكرى الثانية"
+            />
+          </button>
+
+          <button
+            class="photo-card"
+            type="button"
+            data-photo="images/Screenshot 2026-12-22 220333.png"
+          >
+            <img
+              src="images/Screenshot 2026-12-22 220333.png"
+              alt="الذكرى الثالثة"
+            />
+          </button>
+
+          <button
+            class="photo-card"
+            type="button"
+            data-photo="images/Screenshot 2026-12-22 220501.png"
+          >
+            <img
+              src="images/Screenshot 2026-12-22 220501.png"
+              alt="الذكرى الرابعة"
+            />
+          </button>
+        </div>
+      </section>
+
+      <!-- REASONS -->
+      <section class="section reasons">
+        <div class="section-kicker">A FEW THINGS ABOUT YOU</div>
+
+        <h2>ليه إنتِ مميزة؟</h2>
+
+        <div class="reason-grid">
+          <article class="reason-card">
+            <b>♡</b>
+            <h3>قلبك الجميل</h3>
+            <p>طيبتك وحنانك بيخلوا كل اللي حواليكي مبسوطين.</p>
+          </article>
+
+          <article class="reason-card">
+            <b>✦</b>
+            <h3>ضحكتك</h3>
+            <p>ضحكتك لوحدها كفاية تغيّر مود يوم كامل.</p>
+          </article>
+
+          <article class="reason-card">
+            <b>🌷</b>
+            <h3>وجودك</h3>
+            <p>وجودك في العيلة حاجة جميلة ومش بتتعوض.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- WISH -->
+      <section class="wish-box">
+        <div class="wish-stars">✧ ✦ ✧</div>
+
+        <h2>My wish for you</h2>
+
+        <p>
+          أتمنى السنة الجديدة تكون بداية لكل حاجة حلوة نفسك فيها. ربنا يكتبلك
+          أيام شبه قلبك، مليانة نور ونجاح وسعادة.
+        </p>
+
+        <strong> كل سنة وإنتِ طيبة يا أجمل أخت في الدنيا 💜 </strong>
+      </section>
+
+      <!-- SURPRISE -->
+      <section class="surprise" id="surprise" aria-hidden="true" inert>
+        <div class="surprise-card">
+          <div class="big-heart">💜</div>
+
+          <h2>You deserve all the happiness!</h2>
+
+          <p>كل سنة وإنتِ طيبة، وضحكتك ما تفارقش وشك أبدًا.</p>
+
+          <div class="confetti-text">✨ 🎉 💫 🎈 ✨</div>
+        </div>
+      </section>
+
+      <footer>Made with love, just for you <span>♥</span></footer>
+    </main>
+
+    <!-- MUSIC -->
+    <div class="music-panel">
+      <span class="music-icon">♫</span>
+
+      <div class="music-copy">
+        <strong>Birthday soundtrack</strong>
+        <small id="musicStatus">Birthday music</small>
+      </div>
+
+      <button class="music-btn" id="musicBtn" type="button">
+        تشغيل الأغنية ▶
+      </button>
+    </div>
+
+    <audio
+      id="birthdaySong"
+      src="./music/Mahmoud El Esseily - Kol Sana _ Wadi Degla - محمود العسيلي- كل سنة _ وادي دجلة رمضان ٢٠٢٥.mp3"
+      loop
+      preload="auto"
+    ></audio>
+
+    <!-- WELCOME -->
+    <div class="welcome" id="welcome">
+      <div class="welcome-box">
+        <div class="welcome-star">✦</div>
+
+        <h2>Ready for a little magic?</h2>
+
+        <p>مفاجأة صغيرة مخصوص ليكي 💜</p>
+
+        <button id="startBtn" type="button">Let the magic begin ✨</button>
+
+        <small>اضغطي للبدء وتشغيل الأغنية.</small>
+      </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button id="closeLightbox" type="button" aria-label="إغلاق">×</button>
+
+      <img id="lightboxImage" src="" alt="صورة من الذكريات" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
